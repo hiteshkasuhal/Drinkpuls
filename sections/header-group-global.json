@@ -50,6 +50,30 @@
         "container_width": 1508
       }
     },
+    "1795798111cefc5031": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_093a01a_eWCfaq": {
+          "type": "ai_gen_block_093a01a",
+          "settings": {
+            "announcement": "PULS Black Weekend is live!",
+            "show_code": true,
+            "discount_code": "BLACKFRIDAY",
+            "offer_details": "for 30% off month one, or buy coffee at full price and get one merch item 50% off.",
+            "desktop_width_percent": 100,
+            "text_size": 13,
+            "mobile_text_size": 12,
+            "background_color": "#000000",
+            "text_color": "#FFFFFF"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_093a01a_eWCfaq"
+      ],
+      "settings": {}
+    },
     "hk_header_anjb4d": {
       "type": "hk-header",
       "blocks": {
@@ -85,7 +109,7 @@
       ],
       "name": "Header",
       "settings": {
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "text_color": "#162036",
         "text_alignment": "center",
         "padding_top": 25,
@@ -101,6 +125,7 @@
   "order": [
     "hk_richtext_RKNM4G",
     "hk_page_settings_TQFqVC",
+    "1795798111cefc5031",
     "hk_header_anjb4d"
   ]
 }
