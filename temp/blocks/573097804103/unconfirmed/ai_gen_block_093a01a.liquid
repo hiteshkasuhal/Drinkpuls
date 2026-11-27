@@ -1,6 +1,131 @@
+{% doc %}
+  @prompt
+    make a thin black banner across all pages annoucing Puls Black weekend is live! Use code BLACKFRIDAY for 30% off month one or Buy the coffee full price and get one merch itemk 50% off!
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-black-weekend-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 9px 16px;
+    background: {{ block.settings.background_color }};
+    color: {{ block.settings.text_color }};
+    font-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
+    text-align: center;
+  }
+  .ai-black-weekend-{{ ai_gen_id }}__message {
+    margin: 0;
+    font-size: {{ block.settings.text_size }}px;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  .ai-black-weekend-{{ ai_gen_id }}__code {
+    display: inline-block;
+    margin: 0 3px;
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  @media screen and (max-width: 749px) {
+    .ai-black-weekend-{{ ai_gen_id }} {
+      padding: 8px 12px;
+    }
+    .ai-black-weekend-{{ ai_gen_id }}__message {
+      font-size: {{ block.settings.mobile_text_size }}px;
+    }
+  }
+{% endstyle %}
+
+<div class="ai-black-weekend-{{ ai_gen_id }}" role="region" aria-label="Black weekend offer" {{ block.shopify_attributes }}>
+  <p class="ai-black-weekend-{{ ai_gen_id }}__message">
+    {{ block.settings.announcement | escape }}
+    {% if block.settings.show_code %}<span class="ai-black-weekend-{{ ai_gen_id }}__code">{{ block.settings.discount_code | escape }}</span>{% endif %}
+    {{ block.settings.offer_details | escape }}
+  </p>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Black weekend banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "announcement",
+      "label": "Announcement",
+      "default": "PULS Black Weekend is live!"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_code",
+      "label": "Show discount code",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "discount_code",
+      "label": "Discount code",
+      "default": "BLACKFRIDAY"
+    },
+    {
+      "type": "text",
+      "id": "offer_details",
+      "label": "Offer details",
+      "default": "for 30% off month one, or buy coffee at full price and get one merch item 50% off."
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Text size",
+      "min": 10,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 13
+    },
+    {
+      "type": "range",
+      "id": "mobile_text_size",
+      "label": "Mobile text size",
+      "min": 10,
+      "max": 16,
+      "step": 1,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#FFFFFF"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Black weekend banner"
+    }
+  ],
+  "tag": null,
+  "class": "black-weekend-banner"
+}
 {% endschema %}
