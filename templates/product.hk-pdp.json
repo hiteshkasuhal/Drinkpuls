@@ -782,7 +782,7 @@
           "type": "image",
           "settings": {
             "link": "",
-            "image": "shopify://shop_images/pdp-deliver-img.webp",
+            "image": "shopify://shop_images/Frame_2147245840.png",
             "image_mobile": "shopify://shop_images/pdp-deliver-img1mob.webp",
             "image_loading": "lazy",
             "image_performance": "low",
@@ -795,7 +795,7 @@
         "faq_bQF6Gm": {
           "type": "faq",
           "settings": {
-            "question": "100mg Arabica coffee caffeine",
+            "question": "88mg Arabica coffee caffeine",
             "answer": "<p>Arabica coffee provides a smoother caffeine release compared to synthetic sources.At 100mg, it increases alertness and reaction time by blocking adenosine receptors in the brain - helping you feel awake, focused, and mentally sharp without overstimulation or jitters.</p>",
             "font_type": "body",
             "font_type_answer": "body",
@@ -831,7 +831,7 @@
         "faq_WCexrm": {
           "type": "faq",
           "settings": {
-            "question": "5g Coconut-derived MCTs",
+            "question": "Coconut-derived MCTs",
             "answer": "<p>Medium-chain triglycerides (MCTs) are rapidly converted into usable energy rather than stored as fat. They provide a secondary fuel source for both the brain and body, helping smooth energy delivery and reduce reliance on quick caffeine spikes.</p>",
             "font_type": "body",
             "font_type_answer": "body",
