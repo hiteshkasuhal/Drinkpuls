@@ -54,7 +54,7 @@
         "product_image_J9GcYx": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/PRODUCT_IMAHE_1.png",
+            "image": "shopify://shop_images/001_-_Front_image.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -64,7 +64,7 @@
         "product_image_TNr3Ny": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/Frame_2087333726-2.png",
+            "image": "shopify://shop_images/002_-_trust_image.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -74,7 +74,7 @@
         "product_image_Wkbicw": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/pdp-pdt-img3.webp",
+            "image": "shopify://shop_images/003_-_Ingredients.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -84,7 +84,7 @@
         "product_image_3QKM9f": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/pdp-pdt-img4.webp",
+            "image": "shopify://shop_images/004_-_Ingredients_Numbers.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -94,7 +94,7 @@
         "product_image_8WTjqz": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/MONEY_BACK.png",
+            "image": "shopify://shop_images/005_-_Price_Comparisson.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -104,7 +104,7 @@
         "product_image_cfMPNp": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/WHATs_In_PULS.png",
+            "image": "shopify://shop_images/006_-_Ingredient_Breakdown.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
@@ -114,7 +114,7 @@
         "product_image_GEQKYn": {
           "type": "product_image",
           "settings": {
-            "image": "shopify://shop_images/pdp-pdt-img7.webp",
+            "image": "shopify://shop_images/007-_Money_Back.png",
             "image_loading": "lazy",
             "image_performance": "low",
             "custom_id": "",
