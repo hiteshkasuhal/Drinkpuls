@@ -192,7 +192,7 @@
         "variant_h8caVG": {
           "type": "variant",
           "settings": {
-            "active": false,
+            "active": true,
             "index": 1,
             "title": "1 Bag (30 servings)",
             "text": "[per_price]/bag",
@@ -207,7 +207,7 @@
         "variant_wtAn9V": {
           "type": "variant",
           "settings": {
-            "active": true,
+            "active": false,
             "index": 2,
             "title": "2 Bags (60 servings)",
             "text": "[per_price]/bag",
