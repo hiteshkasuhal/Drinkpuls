@@ -1070,7 +1070,7 @@
           "settings": {
             "image": "shopify://shop_images/HP-insides-list2.webp",
             "liquid": "",
-            "title": "100mg",
+            "title": "88mg",
             "text": "<p><strong>Arabica coffee caffeine</strong> for smooth energy and sharper focus.</p>",
             "font_type_title": "heading",
             "font_type_text": "body",
@@ -1102,7 +1102,7 @@
           "settings": {
             "image": "shopify://shop_images/HP-insides-list4.webp",
             "liquid": "",
-            "title": "5g",
+            "title": "mCTs",
             "text": "<p><strong>Coconut-derived MCTs</strong> for brain fuel and mental clarity.</p>",
             "font_type_title": "heading",
             "font_type_text": "body",
