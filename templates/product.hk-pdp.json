@@ -265,8 +265,8 @@
         "stock_GQWYj7": {
           "type": "stock",
           "settings": {
-            "text": "<p>Order Now For Dispatch on Monday &nbsp;| &nbsp;<strong>Royal Mail 48hr</strong></p>",
-            "date": 3,
+            "text": "<p>Order Now For Dispatch on [date] &nbsp;| &nbsp;<strong>Royal Mail 48hr</strong></p>",
+            "date": 1,
             "font_type": "body",
             "custom_id": "",
             "custom_class": "hk-product-stock hk-global-stock"
