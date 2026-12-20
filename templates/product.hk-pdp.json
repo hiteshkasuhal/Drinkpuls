@@ -2433,7 +2433,7 @@
         "stock_qpbf8T": {
           "type": "stock",
           "settings": {
-            "text": "<p><strong>IN STOCK – SELLING FAST.</strong> Order now to secure yours before they’re gone.</p>",
+            "text": "<p><strong>IN STOCK – SELLING FAST.</strong> Order now to secure yours.</p>",
             "date": 3,
             "font_type": "body",
             "position": "left",
