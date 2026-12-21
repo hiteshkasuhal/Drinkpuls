@@ -239,7 +239,7 @@
           "settings": {
             "sub_badge": "&nbsp;YOUR COFFEE, DELIVERED MONTHLY&nbsp;",
             "sub_title": "<strong>Your Monthly PULS Subscription</strong> <em>Monthly delivery. Pause / cancel anytime.&nbsp;</em>",
-            "sub_text": "<ul><li>Delivers every month</li><li>Pause or cancel anytime&nbsp;</li><li>FREE Shipping</li><li>FREE Gifts&nbsp;</li></ul>",
+            "sub_text": "<ul><li>Delivers monthly</li><li>Pause or cancel anytime&nbsp;</li><li>FREE Shipping</li><li>FREE Gifts</li></ul>",
             "one_time_title": "One Time Purchase",
             "free_product1": "puls-coffee-mixer",
             "free_image1": "shopify://shop_images/pdp-pdt-su2.webp",
@@ -336,7 +336,7 @@
             "image_mobile": "shopify://shop_images/pdp-pdt-BEimg1mob.webp",
             "liquid": "",
             "title": "Subscription benefits",
-            "text": "<ul><li>26% OFF EVERY ORDER</li><li>FREE SHIPPING</li><li>FREE Gifts every month</li><li>PAUSE OR CANCEL ANYTIME</li></ul>",
+            "text": "<ul><li>DISCOUNT ON EVERY ORDER</li><li>FREE SHIPPING</li><li>FREE Gifts every month</li><li>PAUSE OR CANCEL ANYTIME</li></ul>",
             "font_type_title": "heading",
             "font_type_text": "body",
             "image_loading": "lazy",
