@@ -1328,7 +1328,7 @@
           "settings": {
             "image": "shopify://shop_images/HP-bar1-svg.webp",
             "liquid": "",
-            "text": "<p>£1.19 per Serving</p>",
+            "text": "<p>£1.33 per Serving</p>",
             "image_loading": "lazy",
             "image_performance": "low",
             "font_type": "body",
