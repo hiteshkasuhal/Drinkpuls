@@ -670,7 +670,7 @@
           "settings": {
             "image": "shopify://shop_images/HP-bar2-svg2.webp",
             "liquid": "",
-            "text": "<p>100mg caffeine</p>",
+            "text": "<p>88mg caffeine</p>",
             "image_loading": "lazy",
             "image_performance": "low",
             "font_type": "body",
